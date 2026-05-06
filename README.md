@@ -22,7 +22,7 @@ All source photographs used in this project were taken by the artist and are ori
 
 ## Reference Images Used as Style Inputs
 
-The following publicly available images from Wikimedia Commons were used as style reference inputs in **Project 4 only**:
+The following publicly available images from Wikimedia Commons were used as style reference inputs in Project 4:
 
 1. **Iranian_Tiles_1.jpg** (used as style.jpg)
    - Description: Interior tilework of the Sheikh Lotfollah Mosque, Isfahan, Iran
