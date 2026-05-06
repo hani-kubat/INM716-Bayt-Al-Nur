@@ -17,6 +17,16 @@ Source photos: personal photographs taken by the artist (flowers, beach, cliff, 
 ### Project 4 — ControlNet + IP-Adapter
 Source photos: personal photographs taken by the artist (red sky, pink beach, sunset nature, cliff2). Combines depth map structural guidance with visual style reference images (Persian calligraphy manuscripts, Iranian tiles) for the most sophisticated pipeline.
 
+## AI Models Used
+
+- **Stable Diffusion XL (SDXL)** — stabilityai/stable-diffusion-xl-base-1.0 — Stability AI
+- **ControlNet Canny SDXL** — diffusers/controlnet-canny-sdxl-1.0 — Hugging Face
+- **ControlNet Depth SDXL** — diffusers/controlnet-depth-sdxl-1.0 — Hugging Face
+- **IP-Adapter SDXL** — h94/IP-Adapter — Hugging Face
+- **DPT Depth Estimation** — Intel/dpt-hybrid-midas — Intel
+
+All models were used via the Hugging Face Diffusers library for academic research purposes.
+
 ## Photography
 All source photographs used in this project were taken by the artist and are original works.
 
