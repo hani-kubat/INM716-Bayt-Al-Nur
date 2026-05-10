@@ -56,3 +56,23 @@ The following publicly available images from Wikimedia Commons were used as styl
    - Licence: Wikimedia Commons public domain
 
 All reference images were used solely for academic research and artistic transformation purposes as part of this coursework.
+
+## Artwork Names
+
+### Emerald Visions (P1)
+The Sacred Canopy, The Ancient Forest, The Sacred Pond, The Garden of Light
+
+### Cobalt Light (P2)
+The Dark Sanctuary, The Minaret, The Dome of Light, The Tulip Mosaic
+
+### Persian Gold (P3)
+The Golden Shore, The Crimson Cliff, The Flower Garden, The Golden Palm
+
+### White Marble (P4)
+The Golden Gate, The White Arch, The Sacred Mosque, The Marble Mihrab
+
+## Links
+- **Website:** https://hanifenurkubat.wixsite.com/bayt-al-nur
+- **Instagram:** https://www.instagram.com/baytalnurarts
+- **TikTok:** https://www.tiktok.com/@baytalnurarts
+- **X/Twitter:** https://x.com/baytalnurarts
